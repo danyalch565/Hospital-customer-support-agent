@@ -1,0 +1,12 @@
+Hospital Name: ABC Hospital
+
+Timings: Open 24/7
+
+Departments:
+Cardiology
+Neurology
+Orthopedics
+
+Appointment fee: 1000 PKR
+
+Emergency service available 24 hours.
